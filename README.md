@@ -1,18 +1,28 @@
+<div align="center">
+
 # Hi, I'm Muhammad Subhan 👋
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&width=435&lines=Security+Researcher;Memory-Safety+Bug+Hunter;Android+%26+Chromium;Open-Source+Contributor)](https://git.io/typing-svg)
+
 **Security Researcher · Memory-Safety Bug Hunter · Open-Source Contributor**
+
+🎓 Cybersecurity Student · 📍 Lahore, Pakistan
 
 *Hunting memory-safety bugs in Android, Chromium & open-source C/C++ — and fixing them upstream.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad%20Subhan-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-subhan-28a638327)
-[![HackerOne](https://img.shields.io/badge/HackerOne-7virusbaba7-494649?style=flat-square&logo=hackerone&logoColor=white)](https://hackerone.com/7virusbaba7)
+[![Email](https://img.shields.io/badge/Email-subhanashfaq66%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:subhanashfaq66@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Subhan1794-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Subhan1794)
+
+</div>
 
 ```c
 #include <stdint.h>
 
 struct MuhammadSubhan {
-    const char *focus = "memory safety";
+    const char *focus  = "memory safety";
+    const char *status = "cybersecurity student";
+    const char *based  = "Lahore, Pakistan";
 
     const char *targets[3] = {
         "Android (AOSP)",
@@ -38,10 +48,10 @@ struct MuhammadSubhan {
 
 ### 🏆 Highlights
 
-- 🔒 Reporter on published GitHub Security Advisories for **lha** — GHSA-x4qf-5wxg-8xx4, GHSA-xw8c-3944-g3rw, GHSA-67fx-fwj5-6973
-- 🐛 Reported **libzip #664** — fixed and merged in PR #665
-- 🔧 Upstream fixes merged — **google/highway #3466**, **google/gemma.cpp #1062**, Filament fixes
-- 📦 Fix PRs open upstream — **protocolbuffers/protobuf**, **google-gemini/gemini-cli**
+- 🔒 Reporter on published GitHub Security Advisories for **lha** — [GHSA-x4qf-5wxg-8xx4](https://github.com/advisories/GHSA-x4qf-5wxg-8xx4), [GHSA-xw8c-3944-g3rw](https://github.com/advisories/GHSA-xw8c-3944-g3rw), [GHSA-67fx-fwj5-6973](https://github.com/advisories/GHSA-67fx-fwj5-6973)
+- 🐛 Reported **libzip #664** — fixed and merged in [PR #665](https://github.com/nih-at/libzip/pull/665)
+- 🔧 Upstream fixes merged — [google/highway #3466](https://github.com/google/highway/pull/3466), [google/gemma.cpp #1062](https://github.com/google/gemma.cpp/pull/1062), Filament fixes
+- 📦 Fix PRs open upstream — [protocolbuffers/protobuf #31866](https://github.com/protocolbuffers/protobuf/pull/31866) & [#31867](https://github.com/protocolbuffers/protobuf/pull/31867), [google-gemini/gemini-cli #30475](https://github.com/google-gemini/gemini-cli/pull/30475)
 
 ### 🛠 Tech I work with
 
@@ -54,5 +64,17 @@ struct MuhammadSubhan {
 
 ### 📊 GitHub Stats
 
-![Subhan's GitHub stats](https://github-readme-stats.vercel.app/api?username=Subhan1794&show_icons=true&theme=dark)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Subhan1794&layout=compact&theme=dark)
+<div align="center">
+
+![Subhan's GitHub stats](https://github-readme-stats.vercel.app/api?username=Subhan1794&show_icons=true&theme=dark&hide_border=true&count_private=true)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Subhan1794&theme=dark&hide_border=true)
+
+</div>
+
+---
+
+<div align="center">
+
+*Every bug verified twice. Every fix filed upstream.* 🔒
+
+</div>
