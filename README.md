@@ -53,6 +53,12 @@ struct MuhammadSubhan {
 - 🔧 Upstream fixes merged — [google/highway #3466](https://github.com/google/highway/pull/3466), [google/gemma.cpp #1062](https://github.com/google/gemma.cpp/pull/1062), Filament fixes
 - 📦 Fix PRs open upstream — [protocolbuffers/protobuf #31866](https://github.com/protocolbuffers/protobuf/pull/31866) & [#31867](https://github.com/protocolbuffers/protobuf/pull/31867), [google-gemini/gemini-cli #30475](https://github.com/google-gemini/gemini-cli/pull/30475)
 
+### 📦 Recent libzip fixes
+
+- [Check args for NULL in zip_source_window seek handler](https://github.com/nih-at/libzip/pull/672) — Fixes [#669](https://github.com/nih-at/libzip/issues/669) — **Merged**
+- [Reject odd-length hex input in ziptool decode_filename](https://github.com/nih-at/libzip/pull/673) — Fixes [#670](https://github.com/nih-at/libzip/issues/670) — **Merged**
+- [Free previous AES context and buffer when reopening Winzip AES source](https://github.com/nih-at/libzip/pull/674) — Fixes [#671](https://github.com/nih-at/libzip/issues/671) — **Open**
+
 ### 🛠 Tech I work with
 
 | Area | Tools |
