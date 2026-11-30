@@ -52,25 +52,7 @@ struct MuhammadSubhan {
 - 🐛 Reported **libzip #664** — fixed and merged in [PR #665](https://github.com/nih-at/libzip/pull/665)
 - 🔧 Upstream fixes merged — [google/highway #3466](https://github.com/google/highway/pull/3466), [google/gemma.cpp #1062](https://github.com/google/gemma.cpp/pull/1062), Filament fixes
 - 📦 Fix PRs open upstream — [protocolbuffers/protobuf #31866](https://github.com/protocolbuffers/protobuf/pull/31866) & [#31867](https://github.com/protocolbuffers/protobuf/pull/31867), [google-gemini/gemini-cli #30475](https://github.com/google-gemini/gemini-cli/pull/30475)
-
-### 📦 Recent libzip fixes
-
-<div align="center">
-
-[![Upstream fixes — nih-at/libzip](https://img.shields.io/badge/UPSTREAM%20FIXES-nih--at%2Flibzip-00E676?style=for-the-badge&logo=github&logoColor=black)](https://github.com/nih-at/libzip/pulls?q=is%3Apr+author%3ASubhan1794)
-[![3 merged • 1 open](https://img.shields.io/badge/3%20merged%20%E2%80%A2%201%20open-00E5FF?style=flat-square&logo=github&logoColor=black)](https://github.com/nih-at/libzip/pulls?q=is%3Apr+author%3ASubhan1794)
-
-</div>
-
-> `// upstream patches — status verified live on GitHub, 30 Nov 2026`
-
-[![PR #672 — NULL check in zip-source-window seek handler](https://img.shields.io/badge/PR%20%23672-NULL%20check%20in%20zip--source--window%20seek%20handler-00E676?style=for-the-badge&logo=github&logoColor=black)](https://github.com/nih-at/libzip/pull/672) — Fixes [#669](https://github.com/nih-at/libzip/issues/669) — ![status: Merged](https://img.shields.io/badge/status-Merged-00E676?style=flat-square) **Merged**
-
-[![PR #673 — Reject odd-length hex in ziptool decode-filename](https://img.shields.io/badge/PR%20%23673-Reject%20odd--length%20hex%20in%20ziptool%20decode--filename-00E5FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/nih-at/libzip/pull/673) — Fixes [#670](https://github.com/nih-at/libzip/issues/670) — ![status: Merged](https://img.shields.io/badge/status-Merged-00E676?style=flat-square) **Merged**
-
-[![PR #674 — Free Winzip AES context and buffer on reopen](https://img.shields.io/badge/PR%20%23674-Free%20Winzip%20AES%20context%20and%20buffer%20on%20reopen-00E5FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/nih-at/libzip/pull/674) — Fixes [#671](https://github.com/nih-at/libzip/issues/671) — ![status: Open](https://img.shields.io/badge/status-Open-FFAB00?style=flat-square) **Open**
-
-[![PR #665 — Mark newly added entries deleted when unchanged](https://img.shields.io/badge/PR%20%23665-Mark%20newly%20added%20entries%20deleted%20when%20unchanged-00E676?style=for-the-badge&logo=github&logoColor=black)](https://github.com/nih-at/libzip/pull/665) — chiliec's fix PR for my issue [#664](https://github.com/nih-at/libzip/issues/664) — Fixes [#664](https://github.com/nih-at/libzip/issues/664) — ![status: Merged](https://img.shields.io/badge/status-Merged-00E676?style=flat-square) **Merged**
+- 📦 Recent libzip fixes — [PR #672](https://github.com/nih-at/libzip/pull/672) Merged (Fixes [#669](https://github.com/nih-at/libzip/issues/669)), [PR #673](https://github.com/nih-at/libzip/pull/673) Merged (Fixes [#670](https://github.com/nih-at/libzip/issues/670)), [PR #674](https://github.com/nih-at/libzip/pull/674) Open (Fixes [#671](https://github.com/nih-at/libzip/issues/671)), [PR #665](https://github.com/nih-at/libzip/pull/665) Merged — chiliec's fix for my issue [#664](https://github.com/nih-at/libzip/issues/664)
 
 ### 🛠 Tech I work with
 
