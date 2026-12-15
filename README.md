@@ -62,8 +62,8 @@ Security reports filed — recognition pending, slots will be filled as listings
 - ⏳ WeKan — report filed, under maintainer review
 - ⏳ UNICEF — report filed, under review
 - ⏳ VICIdial — reports filed, credit requested
-- ⬜ _Reserved_
-- ⬜ _Reserved_
+- ⬜ _Upcoming soon_
+- ⬜ _Upcoming soon_
 
 ### 🛠 Tech I work with
 
