@@ -55,6 +55,16 @@ struct MuhammadSubhan {
 - 📦 Fix PRs open upstream — [protocolbuffers/protobuf #31866](https://github.com/protocolbuffers/protobuf/pull/31866) & [#31867](https://github.com/protocolbuffers/protobuf/pull/31867), [google-gemini/gemini-cli #30475](https://github.com/google-gemini/gemini-cli/pull/30475)
 - 📦 Recent libzip fixes — [PR #672](https://github.com/nih-at/libzip/pull/672) Merged (Fixes [#669](https://github.com/nih-at/libzip/issues/669)), [PR #673](https://github.com/nih-at/libzip/pull/673) Merged (Fixes [#670](https://github.com/nih-at/libzip/issues/670)), [PR #674](https://github.com/nih-at/libzip/pull/674) Open (Fixes [#671](https://github.com/nih-at/libzip/issues/671)), [PR #665](https://github.com/nih-at/libzip/pull/665) Merged — chiliec's fix for my issue [#664](https://github.com/nih-at/libzip/issues/664)
 
+### 🏅 Hall of Fame
+
+Security reports filed — recognition pending, slots will be filled as listings are confirmed:
+
+- ⏳ WeKan — report filed, under maintainer review
+- ⏳ UNICEF — report filed, under review
+- ⏳ VICIdial — reports filed, credit requested
+- ⬜ _Reserved_
+- ⬜ _Reserved_
+
 ### 🛠 Tech I work with
 
 | Area | Tools |
