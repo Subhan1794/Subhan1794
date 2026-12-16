@@ -56,11 +56,38 @@ struct MuhammadSubhan {
 - 📦 Fix PRs open upstream — [protocolbuffers/protobuf #31866](https://github.com/protocolbuffers/protobuf/pull/31866) & [#31867](https://github.com/protocolbuffers/protobuf/pull/31867), [google-gemini/gemini-cli #30475](https://github.com/google-gemini/gemini-cli/pull/30475)
 - 📦 Recent libzip fixes — [PR #672](https://github.com/nih-at/libzip/pull/672) Merged (Fixes [#669](https://github.com/nih-at/libzip/issues/669)), [PR #673](https://github.com/nih-at/libzip/pull/673) Merged (Fixes [#670](https://github.com/nih-at/libzip/issues/670)), [PR #674](https://github.com/nih-at/libzip/pull/674) Open (Fixes [#671](https://github.com/nih-at/libzip/issues/671)), [PR #665](https://github.com/nih-at/libzip/pull/665) Merged — chiliec's fix for my issue [#664](https://github.com/nih-at/libzip/issues/664)
 
-### 🏅 Hall of Fame
+### 🏆 Hall of Fame
 
-Security reports filed — recognition pending, slots will be filled as listings are confirmed:
+<div align="center">
 
-- 🏆 **WeKan** — [CVE Hall of Fame](https://wekan.fi/hall-of-fame/) listed 2026-12-16, 5 gold stars each: VoteScopeBleed ([GHSA-4c76-w5pg-2qjj](https://github.com/wekan/wekan/security/advisories/GHSA-4c76-w5pg-2qjj)) ListSyncSourceBleed ([GHSA-7m6p-v2vj-r39h](https://github.com/wekan/wekan/security/advisories/GHSA-7m6p-v2vj-r39h)) ListDeleteBleed ([GHSA-jw3p-pffx-r44m](https://github.com/wekan/wekan/security/advisories/GHSA-jw3p-pffx-r44m)), DomainProofBleed ([GHSA-mprq-vg65-wjvw](https://github.com/wekan/wekan/security/advisories/GHSA-mprq-vg65-wjvw)) and TemplatePointerBleed ([GHSA-f3jc-rx74-57pg](https://github.com/wekan/wekan/security/advisories/GHSA-f3jc-rx74-57pg)) — 5 entries
+# 🏆✨🏆✨🏆
+
+![Hall of Fame](https://img.shields.io/badge/Hall_of_Fame-WeKan-gold?style=for-the-badge&logo=github)
+![Entries](https://img.shields.io/badge/Entries-5-brightgreen?style=for-the-badge)
+![Stars](https://img.shields.io/badge/Gold_Stars-25-yellow?style=for-the-badge)
+
+### ⭐⭐⭐⭐⭐ &nbsp; WeKan Hall of Fame &nbsp; ⭐⭐⭐⭐⭐
+
+**[View the official Hall of Fame listing →](https://wekan.fi/hall-of-fame/)**
+
+</div>
+
+| 🏆 Vulnerability | 📅 Date | ⭐ Stars | CVE |
+| --- | --- | --- | --- |
+| **TemplatePointerBleed** | 2026-12-16 | ⭐⭐⭐⭐⭐ | No CVE assigned yet |
+| **DomainProofBleed** | 2026-12-16 | ⭐⭐⭐⭐⭐ | No CVE assigned yet |
+| **ListDeleteBleed** | 2026-12-16 | ⭐⭐⭐⭐⭐ | No CVE assigned yet |
+| **ListSyncSourceBleed** | 2026-12-16 | ⭐⭐⭐⭐⭐ | No CVE assigned yet |
+| **VoteScopeBleed** | 2026-12-16 | ⭐⭐⭐⭐⭐ | No CVE assigned yet |
+
+<div align="center">
+
+🏆 🏅 ⭐ 🏅 🏆
+
+*Responsible disclosure by **Muhammad Subhan** ([@Subhan1794](https://github.com/Subhan1794))*
+
+</div>
+
 - ⏳ UNICEF — report filed, under review
 - ⏳ VICIdial — reports filed, credit requested
 - ⬜ _Upcoming soon_
