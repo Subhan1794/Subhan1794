@@ -1,6 +1,6 @@
 <div align="center">
 
-![Muhammad Subhan](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=180&section=header&text=Muhammad%20Subhan&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Security%20Researcher%20%7C%20WeKan%20Hall%20of%20Fame&descAlignY=55&descSize=16)
+![Muhammad Subhan](https://capsule-render.vercel.app/api?type=waving&color=0:05010d,50:1a0533,100:00f5d4&height=180&section=header&text=Muhammad%20Subhan&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlign=50&fontAlignY=35&desc=Security%20Researcher%20%7C%20WeKan%20Hall%20of%20Fame&descAlign=50&descAlignY=55&descSize=16)
 
 </div>
 
@@ -8,9 +8,9 @@
 
 # Hi, I'm Muhammad Subhan 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&width=435&lines=Security+Researcher;Memory-Safety+Bug+Hunter;Android+%26+Chromium;Open-Source+Contributor)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00F5D4&center=true&vCenter=true&width=435&lines=Security+Researcher;Memory-Safety+Bug+Hunter;Android+%26+Chromium;Open-Source+Contributor)](https://git.io/typing-svg)
 
-**Cybersecurity Student | Security Researcher | WeKan Hall of Fame | AI-Assisted Coding & Automation | Wazuh SIEM | CEH v13 (in progress) | CompTIA A+**
+**Cybersecurity Student | Security Researcher | WeKan Hall of Fame | AI-Assisted Coding & Automation | Wazuh SIEM | CEH v13 | CompTIA A+**
 
 📍 Lahore, Pakistan
 
