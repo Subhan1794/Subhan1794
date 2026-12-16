@@ -49,7 +49,7 @@ struct MuhammadSubhan {
 ### 🏆 Highlights
 
 - 🔒 Reporter on published GitHub Security Advisories for **lha** — [GHSA-x4qf-5wxg-8xx4](https://github.com/advisories/GHSA-x4qf-5wxg-8xx4), [GHSA-xw8c-3944-g3rw](https://github.com/advisories/GHSA-xw8c-3944-g3rw), [GHSA-67fx-fwj5-6973](https://github.com/advisories/GHSA-67fx-fwj5-6973)
-- 🔒 Reporter on private GitHub Security Advisories for **WeKan** — [GHSA-4c76-w5pg-2qjj](https://github.com/wekan/wekan/security/advisories/GHSA-4c76-w5pg-2qjj), [GHSA-7m6p-v2vj-r39h](https://github.com/wekan/wekan/security/advisories/GHSA-7m6p-v2vj-r39h) (Moderate; both accepted by the maintainer, publication pending; links open after publication)
+- 🔒 Reporter on published GitHub Security Advisories for **WeKan** — [GHSA-4c76-w5pg-2qjj](https://github.com/wekan/wekan/security/advisories/GHSA-4c76-w5pg-2qjj), [GHSA-7m6p-v2vj-r39h](https://github.com/wekan/wekan/security/advisories/GHSA-7m6p-v2vj-r39h) (Moderate, published 2026-12-16)
 - 🐛 Reported **libzip #664** — fixed and merged in [PR #665](https://github.com/nih-at/libzip/pull/665)
 - 🐛 Reported **libical #1514** — fixed and merged in [PR #1518](https://github.com/libical/libical/pull/1518) (maintainer's fix)
 - 🔧 Upstream fixes merged — [google/highway #3466](https://github.com/google/highway/pull/3466), [google/gemma.cpp #1062](https://github.com/google/gemma.cpp/pull/1062), Filament fixes
@@ -60,7 +60,7 @@ struct MuhammadSubhan {
 
 Security reports filed — recognition pending, slots will be filled as listings are confirmed:
 
-- ⏳ WeKan — two security advisories accepted, Hall of Fame listing pending
+- 🏆 **WeKan** — [CVE Hall of Fame](https://wekan.fi/hall-of-fame/) listed 2026-12-16, 5 gold stars each: VoteScopeBleed ([GHSA-4c76-w5pg-2qjj](https://github.com/wekan/wekan/security/advisories/GHSA-4c76-w5pg-2qjj)) and ListSyncSourceBleed ([GHSA-7m6p-v2vj-r39h](https://github.com/wekan/wekan/security/advisories/GHSA-7m6p-v2vj-r39h))
 - ⏳ UNICEF — report filed, under review
 - ⏳ VICIdial — reports filed, credit requested
 - ⬜ _Upcoming soon_
