@@ -49,7 +49,7 @@ struct MuhammadSubhan {
 ### 🏆 Highlights
 
 - 🔒 Reporter on published GitHub Security Advisories for **lha** — [GHSA-x4qf-5wxg-8xx4](https://github.com/advisories/GHSA-x4qf-5wxg-8xx4), [GHSA-xw8c-3944-g3rw](https://github.com/advisories/GHSA-xw8c-3944-g3rw), [GHSA-67fx-fwj5-6973](https://github.com/advisories/GHSA-67fx-fwj5-6973)
-- 🔒 Reporter on published GitHub Security Advisories for **WeKan** — [GHSA-4c76-w5pg-2qjj](https://github.com/wekan/wekan/security/advisories/GHSA-4c76-w5pg-2qjj), [GHSA-7m6p-v2vj-r39h](https://github.com/wekan/wekan/security/advisories/GHSA-7m6p-v2vj-r39h), [GHSA-jw3p-pffx-r44m](https://github.com/wekan/wekan/security/advisories/GHSA-jw3p-pffx-r44m) (Moderate, published 2026-12-16)
+- 🔒 Reporter on published GitHub Security Advisories for **WeKan** — [GHSA-4c76-w5pg-2qjj](https://github.com/wekan/wekan/security/advisories/GHSA-4c76-w5pg-2qjj), [GHSA-7m6p-v2vj-r39h](https://github.com/wekan/wekan/security/advisories/GHSA-7m6p-v2vj-r39h), [GHSA-jw3p-pffx-r44m](https://github.com/wekan/wekan/security/advisories/GHSA-jw3p-pffx-r44m), [GHSA-mprq-vg65-wjvw](https://github.com/wekan/wekan/security/advisories/GHSA-mprq-vg65-wjvw), [GHSA-f3jc-rx74-57pg](https://github.com/wekan/wekan/security/advisories/GHSA-f3jc-rx74-57pg) (Moderate, published 2026-12-16)
 - 🐛 Reported **libzip #664** — fixed and merged in [PR #665](https://github.com/nih-at/libzip/pull/665)
 - 🐛 Reported **libical #1514** — fixed and merged in [PR #1518](https://github.com/libical/libical/pull/1518) (maintainer's fix)
 - 🔧 Upstream fixes merged — [google/highway #3466](https://github.com/google/highway/pull/3466), [google/gemma.cpp #1062](https://github.com/google/gemma.cpp/pull/1062), Filament fixes
@@ -60,7 +60,7 @@ struct MuhammadSubhan {
 
 Security reports filed — recognition pending, slots will be filled as listings are confirmed:
 
-- 🏆 **WeKan** — [CVE Hall of Fame](https://wekan.fi/hall-of-fame/) listed 2026-12-16, 5 gold stars each: VoteScopeBleed ([GHSA-4c76-w5pg-2qjj](https://github.com/wekan/wekan/security/advisories/GHSA-4c76-w5pg-2qjj)) ListSyncSourceBleed ([GHSA-7m6p-v2vj-r39h](https://github.com/wekan/wekan/security/advisories/GHSA-7m6p-v2vj-r39h)) and ListDeleteBleed ([GHSA-jw3p-pffx-r44m](https://github.com/wekan/wekan/security/advisories/GHSA-jw3p-pffx-r44m))
+- 🏆 **WeKan** — [CVE Hall of Fame](https://wekan.fi/hall-of-fame/) listed 2026-12-16, 5 gold stars each: VoteScopeBleed ([GHSA-4c76-w5pg-2qjj](https://github.com/wekan/wekan/security/advisories/GHSA-4c76-w5pg-2qjj)) ListSyncSourceBleed ([GHSA-7m6p-v2vj-r39h](https://github.com/wekan/wekan/security/advisories/GHSA-7m6p-v2vj-r39h)) ListDeleteBleed ([GHSA-jw3p-pffx-r44m](https://github.com/wekan/wekan/security/advisories/GHSA-jw3p-pffx-r44m)), DomainProofBleed ([GHSA-mprq-vg65-wjvw](https://github.com/wekan/wekan/security/advisories/GHSA-mprq-vg65-wjvw)) and TemplatePointerBleed ([GHSA-f3jc-rx74-57pg](https://github.com/wekan/wekan/security/advisories/GHSA-f3jc-rx74-57pg)) — 5 entries
 - ⏳ UNICEF — report filed, under review
 - ⏳ VICIdial — reports filed, credit requested
 - ⬜ _Upcoming soon_
