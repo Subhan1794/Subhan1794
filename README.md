@@ -1,5 +1,11 @@
 <div align="center">
 
+![Muhammad Subhan](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=180&section=header&text=Muhammad%20Subhan&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Security%20Researcher%20%7C%20WeKan%20Hall%20of%20Fame&descAlignY=55&descSize=16)
+
+</div>
+
+<div align="center">
+
 # Hi, I'm Muhammad Subhan 👋
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&width=435&lines=Security+Researcher;Memory-Safety+Bug+Hunter;Android+%26+Chromium;Open-Source+Contributor)](https://git.io/typing-svg)
@@ -13,6 +19,9 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad%20Subhan-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-subhan-28a638327)
 [![Email](https://img.shields.io/badge/Email-subhanashfaq66%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:subhanashfaq66@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Subhan1794-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Subhan1794)
+![Profile Views](https://komarev.com/ghpvc/?username=Subhan1794&color=blue&style=flat-square&label=Profile+Views)
+![Hall of Fame](https://img.shields.io/badge/Hall_of_Fame-WeKan-gold?style=flat-square&logo=github)
+![Advisories](https://img.shields.io/badge/Published_Advisories-8-red?style=flat-square&logo=github)
 
 </div>
 
@@ -128,5 +137,10 @@ struct MuhammadSubhan {
 <div align="center">
 
 *Every bug verified twice. Every fix filed upstream.* 🔒
+
+</div>
+<div align="center">
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=100&section=footer&animation=fadeIn)
 
 </div>
