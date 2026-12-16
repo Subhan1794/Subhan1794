@@ -138,14 +138,6 @@ struct MuhammadSubhan {
 | **Chromium** | Renderer, Mojo/IPC, Chrome VRP |
 | **Workflow** | Git, GitHub Actions, PoC harnesses |
 
-### 📈 Contribution Activity
-
-<div align="center">
-
-![Subhan1794 contribution chart](https://ghchart.rshah.org/f5c542/Subhan1794)
-
-</div>
-
 ### 📊 GitHub Stats
 
 <div align="center">
