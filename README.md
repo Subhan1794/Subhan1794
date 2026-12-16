@@ -1,6 +1,6 @@
 <div align="center">
 
-![Muhammad Subhan](https://capsule-render.vercel.app/api?type=waving&color=0:000000,55:3B0764,100:D4AF37&height=180&section=header&text=Muhammad%20Subhan&fontSize=42&fontColor=F5D76E&animation=fadeIn&fontAlign=50&fontAlignY=35&desc=Security%20Researcher%20%7C%20WeKan%20Hall%20of%20Fame&descAlign=50&descAlignY=55&descSize=16)
+![Muhammad Subhan](https://capsule-render.vercel.app/api?type=waving&color=0:0a0018,45:3b0764,75:7c3aed,100:f5c542&height=180&section=header&text=Muhammad%20Subhan&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlign=50&fontAlignY=35&desc=Security%20Researcher%20%7C%20WeKan%20Hall%20of%20Fame&descAlign=50&descAlignY=55&descSize=16)
 
 </div>
 
@@ -8,7 +8,7 @@
 
 # Hi, I'm Muhammad Subhan 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=D4AF37&background=000000&center=true&vCenter=true&width=435&lines=Security+Researcher;Memory-Safety+Bug+Hunter;Android+%26+Chromium;Open-Source+Contributor)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F5C542&center=true&vCenter=true&width=435&lines=Security+Researcher;Memory-Safety+Bug+Hunter;Android+%26+Chromium;Open-Source+Contributor)](https://git.io/typing-svg)
 
 **Cybersecurity Student | Security Researcher | WeKan Hall of Fame | AI-Assisted Coding & Automation | Wazuh SIEM | CEH v13 | CompTIA A+**
 
@@ -16,19 +16,12 @@
 
 *Hunting memory-safety bugs in Android, Chromium & open-source C/C++ — and fixing them upstream.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad%20Subhan-000000?style=flat-square&logo=linkedin&logoColor=D4AF37&labelColor=3B0764)](https://www.linkedin.com/in/muhammad-subhan-28a638327)
-[![Email](https://img.shields.io/badge/Email-subhanashfaq66%40gmail.com-000000?style=flat-square&logo=gmail&logoColor=D4AF37&labelColor=3B0764)](mailto:subhanashfaq66@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Subhan1794-000000?style=flat-square&logo=github&logoColor=D4AF37&labelColor=3B0764)](https://github.com/Subhan1794)
-![Profile Views](https://komarev.com/ghpvc/?username=Subhan1794&color=D4AF37&style=flat-square&label=Profile+Views&labelColor=000000)
-![Hall of Fame](https://img.shields.io/badge/Hall_of_Fame-WeKan-D4AF37?style=flat-square&logo=github&logoColor=000000&labelColor=000000)
-![Advisories](https://img.shields.io/badge/Published_Advisories-8-6D28D9?style=flat-square&logo=github&logoColor=F5D76E&labelColor=000000)
-
-![C](https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=D4AF37&labelColor=3B0764)
-![C++](https://img.shields.io/badge/C%2B%2B-000000?style=for-the-badge&logo=cplusplus&logoColor=D4AF37&labelColor=3B0764)
-![ASan](https://img.shields.io/badge/ASan-6D28D9?style=for-the-badge&logoColor=F5D76E&labelColor=000000)
-![UBSan](https://img.shields.io/badge/UBSan-6D28D9?style=for-the-badge&logoColor=F5D76E&labelColor=000000)
-![Fuzzing](https://img.shields.io/badge/Fuzzing-D4AF37?style=for-the-badge&logoColor=000000&labelColor=000000)
-![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=D4AF37&labelColor=3B0764)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad%20Subhan-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-subhan-28a638327)
+[![Email](https://img.shields.io/badge/Email-subhanashfaq66%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:subhanashfaq66@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Subhan1794-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Subhan1794)
+![Profile Views](https://komarev.com/ghpvc/?username=Subhan1794&color=7c3aed&style=flat-square&label=Profile+Views)
+![Hall of Fame](https://img.shields.io/badge/Hall_of_Fame-WeKan-gold?style=flat-square&logo=github)
+![Advisories](https://img.shields.io/badge/Published_Advisories-8-red?style=flat-square&logo=github)
 
 </div>
 
@@ -56,29 +49,6 @@ struct MuhammadSubhan {
 };
 ```
 
-### 💻 Terminal
-
-```bash
-$ whoami
-Muhammad Subhan — Security Researcher
-
-$ focus --current
-Android · Chromium · Open-source C/C++ · Memory safety
-
-$ verify --twice
-ASan/UBSan proof · reproducible PoC · no static-only claims
-
-$ disclose --responsibly
-Issue first → fix PR upstream → Hall of Fame
-```
-
-<div align="center">
-
-<img src="assets/dither-portrait.svg" alt="Animated dither portrait" width="300" />
-<img src="assets/gitworld.svg" alt="Animated GitWorld city" width="560" />
-
-</div>
-
 ### 🔍 What I do
 
 - Hunt memory-safety bugs — OOB read/write, use-after-free, integer overflow, DoS — in Android native code, Chromium, and OSS C/C++ libraries
@@ -89,9 +59,9 @@ Issue first → fix PR upstream → Hall of Fame
 
 <div align="center">
 
-![Security Advisories](https://img.shields.io/badge/Security_Advisories-8_Published-6D28D9?style=for-the-badge&logo=github&logoColor=F5D76E&labelColor=000000)
-![Merged Fixes](https://img.shields.io/badge/Merged_Fixes-Upstream-D4AF37?style=for-the-badge&logoColor=000000&labelColor=000000)
-![Open PRs](https://img.shields.io/badge/Open_Fix_PRs-4-000000?style=for-the-badge&logoColor=D4AF37&labelColor=3B0764)
+![Security Advisories](https://img.shields.io/badge/Security_Advisories-8_Published-red?style=for-the-badge&logo=github)
+![Merged Fixes](https://img.shields.io/badge/Merged_Fixes-Upstream-brightgreen?style=for-the-badge)
+![Open PRs](https://img.shields.io/badge/Open_Fix_PRs-4-blue?style=for-the-badge)
 
 ### ✨🔒✨ Security Research Highlights ✨🔒✨
 
@@ -113,9 +83,9 @@ Issue first → fix PR upstream → Hall of Fame
 
 # 🏆✨🏆✨🏆
 
-![Hall of Fame](https://img.shields.io/badge/Hall_of_Fame-WeKan-D4AF37?style=for-the-badge&logo=github&logoColor=000000&labelColor=000000)
-![Entries](https://img.shields.io/badge/Entries-5-6D28D9?style=for-the-badge&logoColor=F5D76E&labelColor=000000)
-![Stars](https://img.shields.io/badge/Gold_Stars-25-D4AF37?style=for-the-badge&logoColor=000000&labelColor=000000)
+![Hall of Fame](https://img.shields.io/badge/Hall_of_Fame-WeKan-gold?style=for-the-badge&logo=github)
+![Entries](https://img.shields.io/badge/Entries-5-brightgreen?style=for-the-badge)
+![Stars](https://img.shields.io/badge/Gold_Stars-25-yellow?style=for-the-badge)
 
 ### ⭐⭐⭐⭐⭐ &nbsp; WeKan Hall of Fame &nbsp; ⭐⭐⭐⭐⭐
 
@@ -168,11 +138,11 @@ Issue first → fix PR upstream → Hall of Fame
 | **Chromium** | Renderer, Mojo/IPC, Chrome VRP |
 | **Workflow** | Git, GitHub Actions, PoC harnesses |
 
-### 🐍 Contribution Snake
+### 📈 Contribution Activity
 
 <div align="center">
 
-<img src="dist/github-snake.svg" alt="Black, gold and royal-purple contribution snake" width="880" />
+![Subhan1794 contribution chart](https://ghchart.rshah.org/f5c542/Subhan1794)
 
 </div>
 
@@ -180,8 +150,8 @@ Issue first → fix PR upstream → Hall of Fame
 
 <div align="center">
 
-![Subhan's GitHub stats](https://github-readme-stats.vercel.app/api?username=Subhan1794&show_icons=true&bg_color=000000&title_color=D4AF37&icon_color=8B5CF6&text_color=FFFFFF&hide_border=true&count_private=true)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Subhan1794&background=000000&ring=D4AF37&fire=8B5CF6&currStreakLabel=D4AF37&sideLabels=F5D76E&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=FFFFFF&hide_border=true)
+![Subhan's GitHub stats](https://github-readme-stats.vercel.app/api?username=Subhan1794&show_icons=true&theme=dark&hide_border=true&count_private=true)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Subhan1794&theme=dark&hide_border=true)
 
 </div>
 
@@ -194,6 +164,6 @@ Issue first → fix PR upstream → Hall of Fame
 </div>
 <div align="center">
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:D4AF37,45:3B0764,100:000000&height=100&section=footer&animation=fadeIn)
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:f5c542,45:7c3aed,100:0a0018&height=100&section=footer&animation=fadeIn)
 
 </div>
