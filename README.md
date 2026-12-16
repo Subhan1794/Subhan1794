@@ -101,14 +101,6 @@ struct MuhammadSubhan {
 | **ListSyncSourceBleed** | 2026-12-16 | ⭐⭐⭐⭐⭐ | No CVE assigned yet |
 | **VoteScopeBleed** | 2026-12-16 | ⭐⭐⭐⭐⭐ | No CVE assigned yet |
 
-<div align="center">
-
-🏆 🏅 ⭐ 🏅 🏆
-
-*Responsible disclosure by **Muhammad Subhan** ([@Subhan1794](https://github.com/Subhan1794))*
-
-</div>
-
 - ⏳ UNICEF — report filed, under review
 - ⏳ VICIdial — reports filed, credit requested
 - ⬜ _Upcoming soon_
