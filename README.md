@@ -141,6 +141,6 @@ struct MuhammadSubhan {
 </div>
 <div align="center">
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=100&section=footer&animation=fadeIn)
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:00f5d4,50:1a0533,100:05010d&height=100&section=footer&animation=fadeIn)
 
 </div>
