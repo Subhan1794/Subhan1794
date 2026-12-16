@@ -106,6 +106,29 @@ struct MuhammadSubhan {
 - ⬜ _Upcoming soon_
 - ⬜ _Upcoming soon_
 
+### 🚧 Currently Building
+
+- **Memory-safety research** — verified Android, Chromium and open-source C/C++ findings with reproducible proof-of-concept harnesses
+- **Upstream fixes** — turning confirmed reports into reviewed fix pull requests
+- **Security operations skills** — Wazuh SIEM, detection workflows and hands-on lab practice
+
+### 🛡️ Security Tooling Stack
+
+| Area | Tools |
+| --- | --- |
+| **Memory safety** | AddressSanitizer, UndefinedBehaviorSanitizer, HWASan, fuzzing harnesses |
+| **Code review** | C/C++ audit, Android native code, Chromium IPC surfaces |
+| **Web security** | Caido, manual authorization testing, reproducible PoCs |
+| **Security operations** | Wazuh SIEM, log analysis, detection practice |
+| **Workflow** | Git, GitHub Actions, issue-first disclosure, upstream fix PRs |
+
+### 🔐 Vulnerability Disclosures
+
+| Project | Published advisories | Status |
+| --- | --- | --- |
+| **WeKan** | [GHSA-4c76-w5pg-2qjj](https://github.com/wekan/wekan/security/advisories/GHSA-4c76-w5pg-2qjj) · [GHSA-7m6p-v2vj-r39h](https://github.com/wekan/wekan/security/advisories/GHSA-7m6p-v2vj-r39h) · [GHSA-jw3p-pffx-r44m](https://github.com/wekan/wekan/security/advisories/GHSA-jw3p-pffx-r44m) · [GHSA-mprq-vg65-wjvw](https://github.com/wekan/wekan/security/advisories/GHSA-mprq-vg65-wjvw) · [GHSA-f3jc-rx74-57pg](https://github.com/wekan/wekan/security/advisories/GHSA-f3jc-rx74-57pg) | Published · Hall of Fame · CVE not assigned yet |
+| **lha** | [GHSA-x4qf-5wxg-8xx4](https://github.com/advisories/GHSA-x4qf-5wxg-8xx4) · [GHSA-xw8c-3944-g3rw](https://github.com/advisories/GHSA-xw8c-3944-g3rw) · [GHSA-67fx-fwj5-6973](https://github.com/advisories/GHSA-67fx-fwj5-6973) | Published |
+
 ### 🛠 Tech I work with
 
 | Area | Tools |
@@ -114,6 +137,14 @@ struct MuhammadSubhan {
 | **C / C++** | Memory safety, fuzzing, sanitizers, code review |
 | **Chromium** | Renderer, Mojo/IPC, Chrome VRP |
 | **Workflow** | Git, GitHub Actions, PoC harnesses |
+
+### 📈 Contribution Activity
+
+<div align="center">
+
+![Subhan1794 contribution chart](https://ghchart.rshah.org/00f5d4/Subhan1794)
+
+</div>
 
 ### 📊 GitHub Stats
 
