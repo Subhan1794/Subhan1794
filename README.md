@@ -10,9 +10,9 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&width=435&lines=Security+Researcher;Memory-Safety+Bug+Hunter;Android+%26+Chromium;Open-Source+Contributor)](https://git.io/typing-svg)
 
-**Security Researcher · Memory-Safety Bug Hunter · Open-Source Contributor**
+**Cybersecurity Student | Security Researcher | WeKan Hall of Fame | AI-Assisted Coding & Automation | Wazuh SIEM | CEH v13 (in progress) | CompTIA A+**
 
-🎓 Cybersecurity Student · 📍 Lahore, Pakistan
+📍 Lahore, Pakistan
 
 *Hunting memory-safety bugs in Android, Chromium & open-source C/C++ — and fixing them upstream.*
 
