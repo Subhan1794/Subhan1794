@@ -71,11 +71,10 @@ struct MuhammadSubhan {
 | --- | --- | --- |
 | 🔒 **lha** | Reporter on published GitHub Security Advisories | [GHSA-x4qf-5wxg-8xx4](https://github.com/advisories/GHSA-x4qf-5wxg-8xx4) · [GHSA-xw8c-3944-g3rw](https://github.com/advisories/GHSA-xw8c-3944-g3rw) · [GHSA-67fx-fwj5-6973](https://github.com/advisories/GHSA-67fx-fwj5-6973) |
 | 🔒 **WeKan** | Reporter on published GitHub Security Advisories (Moderate, published 2026-12-16) | [GHSA-4c76-w5pg-2qjj](https://github.com/wekan/wekan/security/advisories/GHSA-4c76-w5pg-2qjj) · [GHSA-7m6p-v2vj-r39h](https://github.com/wekan/wekan/security/advisories/GHSA-7m6p-v2vj-r39h) · [GHSA-jw3p-pffx-r44m](https://github.com/wekan/wekan/security/advisories/GHSA-jw3p-pffx-r44m) · [GHSA-mprq-vg65-wjvw](https://github.com/wekan/wekan/security/advisories/GHSA-mprq-vg65-wjvw) · [GHSA-f3jc-rx74-57pg](https://github.com/wekan/wekan/security/advisories/GHSA-f3jc-rx74-57pg) |
-| 🐛 **libzip** | Reported #664 — fixed and merged | [PR #665](https://github.com/nih-at/libzip/pull/665) |
 | 🐛 **libical** | Reported #1514 — fixed and merged (maintainer's fix) | [PR #1518](https://github.com/libical/libical/pull/1518) |
 | 🔧 **Upstream** | Fixes merged | [google/highway #3466](https://github.com/google/highway/pull/3466) · [google/gemma.cpp #1062](https://github.com/google/gemma.cpp/pull/1062) · Filament fixes |
 | 📦 **Open PRs** | Fix PRs open upstream | [protocolbuffers/protobuf #31866](https://github.com/protocolbuffers/protobuf/pull/31866) & [#31867](https://github.com/protocolbuffers/protobuf/pull/31867) · [google-gemini/gemini-cli #30475](https://github.com/google-gemini/gemini-cli/pull/30475) |
-| 📦 **libzip fixes** | Recent fixes | [PR #672](https://github.com/nih-at/libzip/pull/672) Merged (Fixes [#669](https://github.com/nih-at/libzip/issues/669)) · [PR #673](https://github.com/nih-at/libzip/pull/673) Merged (Fixes [#670](https://github.com/nih-at/libzip/issues/670)) · [PR #674](https://github.com/nih-at/libzip/pull/674) Open (Fixes [#671](https://github.com/nih-at/libzip/issues/671)) · [PR #665](https://github.com/nih-at/libzip/pull/665) Merged — chiliec's fix for my issue [#664](https://github.com/nih-at/libzip/issues/664) |
+| 🐛 **libzip** | Reported #664, fixed & merged; recent fixes | [PR #672](https://github.com/nih-at/libzip/pull/672) Merged (Fixes [#669](https://github.com/nih-at/libzip/issues/669)) · [PR #673](https://github.com/nih-at/libzip/pull/673) Merged (Fixes [#670](https://github.com/nih-at/libzip/issues/670)) · [PR #674](https://github.com/nih-at/libzip/pull/674) Open (Fixes [#671](https://github.com/nih-at/libzip/issues/671)) · [PR #665](https://github.com/nih-at/libzip/pull/665) Merged — chiliec's fix for my issue [#664](https://github.com/nih-at/libzip/issues/664) |
 
 ### 🏆 Hall of Fame
 
@@ -103,8 +102,6 @@ struct MuhammadSubhan {
 
 - ⏳ UNICEF — report filed, under review
 - ⏳ VICIdial — reports filed, credit requested
-- ⬜ _Upcoming soon_
-- ⬜ _Upcoming soon_
 
 ### 🚧 Currently Building
 
@@ -112,31 +109,16 @@ struct MuhammadSubhan {
 - **Upstream fixes** — turning confirmed reports into reviewed fix pull requests
 - **Security operations skills** — Wazuh SIEM, detection workflows and hands-on lab practice
 
-### 🛡️ Security Tooling Stack
+### 🛡️ Tools & Tech
 
 | Area | Tools |
 | --- | --- |
-| **Memory safety** | AddressSanitizer, UndefinedBehaviorSanitizer, HWASan, fuzzing harnesses |
-| **Code review** | C/C++ audit, Android native code, Chromium IPC surfaces |
+| **Android** | AOSP, NDK, Binder, SurfaceFlinger, ASan, UBSan, HWASan |
+| **C / C++** | Memory safety, fuzzing harnesses, sanitizers, code review |
+| **Chromium** | Renderer, Mojo/IPC, Chrome VRP |
 | **Web security** | Caido, manual authorization testing, reproducible PoCs |
 | **Security operations** | Wazuh SIEM, log analysis, detection practice |
 | **Workflow** | Git, GitHub Actions, issue-first disclosure, upstream fix PRs |
-
-### 🔐 Vulnerability Disclosures
-
-| Project | Published advisories | Status |
-| --- | --- | --- |
-| **WeKan** | [GHSA-4c76-w5pg-2qjj](https://github.com/wekan/wekan/security/advisories/GHSA-4c76-w5pg-2qjj) · [GHSA-7m6p-v2vj-r39h](https://github.com/wekan/wekan/security/advisories/GHSA-7m6p-v2vj-r39h) · [GHSA-jw3p-pffx-r44m](https://github.com/wekan/wekan/security/advisories/GHSA-jw3p-pffx-r44m) · [GHSA-mprq-vg65-wjvw](https://github.com/wekan/wekan/security/advisories/GHSA-mprq-vg65-wjvw) · [GHSA-f3jc-rx74-57pg](https://github.com/wekan/wekan/security/advisories/GHSA-f3jc-rx74-57pg) | Published · Hall of Fame · CVE not assigned yet |
-| **lha** | [GHSA-x4qf-5wxg-8xx4](https://github.com/advisories/GHSA-x4qf-5wxg-8xx4) · [GHSA-xw8c-3944-g3rw](https://github.com/advisories/GHSA-xw8c-3944-g3rw) · [GHSA-67fx-fwj5-6973](https://github.com/advisories/GHSA-67fx-fwj5-6973) | Published |
-
-### 🛠 Tech I work with
-
-| Area | Tools |
-| --- | --- |
-| **Android** | AOSP, NDK, ASan, UBSan, HWASan, Binder, SurfaceFlinger |
-| **C / C++** | Memory safety, fuzzing, sanitizers, code review |
-| **Chromium** | Renderer, Mojo/IPC, Chrome VRP |
-| **Workflow** | Git, GitHub Actions, PoC harnesses |
 
 ### 📊 GitHub Stats
 
