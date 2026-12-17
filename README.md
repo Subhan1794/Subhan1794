@@ -69,7 +69,7 @@ struct MuhammadSubhan {
 
 | 🏆 Area | 📌 Achievement | 🔗 Details |
 | --- | --- | --- |
-| 🔒 **lha** | Reporter on published GitHub Security Advisories | [GHSA-x4qf-5wxg-8xx4](https://github.com/advisories/GHSA-x4qf-5wxg-8xx4) · [GHSA-xw8c-3944-g3rw](https://github.com/advisories/GHSA-xw8c-3944-g3rw) · [GHSA-67fx-fwj5-6973](https://github.com/advisories/GHSA-67fx-fwj5-6973) |
+| 🔒 **lha** | Reporter on published GitHub Security Advisories | [GHSA-x4qf-5wxg-8xx4](https://github.com/jca02266/lha/security/advisories/GHSA-x4qf-5wxg-8xx4) · [GHSA-xw8c-3944-g3rw](https://github.com/jca02266/lha/security/advisories/GHSA-xw8c-3944-g3rw) · [GHSA-67fx-fwj5-6973](https://github.com/jca02266/lha/security/advisories/GHSA-67fx-fwj5-6973) |
 | 🔒 **WeKan** | Reporter on published GitHub Security Advisories (Moderate, published 2026-12-16) | [GHSA-4c76-w5pg-2qjj](https://github.com/wekan/wekan/security/advisories/GHSA-4c76-w5pg-2qjj) · [GHSA-7m6p-v2vj-r39h](https://github.com/wekan/wekan/security/advisories/GHSA-7m6p-v2vj-r39h) · [GHSA-jw3p-pffx-r44m](https://github.com/wekan/wekan/security/advisories/GHSA-jw3p-pffx-r44m) · [GHSA-mprq-vg65-wjvw](https://github.com/wekan/wekan/security/advisories/GHSA-mprq-vg65-wjvw) · [GHSA-f3jc-rx74-57pg](https://github.com/wekan/wekan/security/advisories/GHSA-f3jc-rx74-57pg) |
 | 🐛 **libical** | Reported #1514 — fixed and merged (maintainer's fix) | [PR #1518](https://github.com/libical/libical/pull/1518) |
 | 🔧 **Upstream** | Fixes merged | [google/highway #3466](https://github.com/google/highway/pull/3466) · [google/gemma.cpp #1062](https://github.com/google/gemma.cpp/pull/1062) · Filament fixes |
