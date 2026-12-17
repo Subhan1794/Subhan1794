@@ -102,8 +102,6 @@ struct MuhammadSubhan {
 
 <div align="center">
 
-![FIM One](https://capsule-render.vercel.app/api?type=waving&color=0:0a0018,50:7c3aed,100:f5c542&height=120&section=header&text=FIM%20One&fontSize=36&fontColor=ffffff&animation=fadeIn&desc=Security%20Hall%20of%20Fame&descSize=16&descAlignY=62)
-
 ![FIM One Hall of Fame](https://img.shields.io/badge/Hall_of_Fame-FIM_One-gold?style=for-the-badge&logo=github)
 ![Entries](https://img.shields.io/badge/Entries-3-brightgreen?style=for-the-badge)
 ![Severity](https://img.shields.io/badge/2_High_%2B_1_Medium-red?style=for-the-badge)
