@@ -49,13 +49,21 @@ struct MuhammadSubhan {
 };
 ```
 
-### 🔍 What I do
+<div align="center">
+
+## 🔍✨ What I Do ✨🔍
+
+</div>
 
 - Hunt memory-safety bugs — OOB read/write, use-after-free, integer overflow, DoS — in Android native code, Chromium, and OSS C/C++ libraries
 - Verify every finding twice, with ASan/UBSan proof — no static-only claims, no fake proof
 - File the issue, then open the fix PR myself, so the fix actually lands upstream
 
-### 🏆 Highlights
+<div align="center">
+
+## 🏆✨ Highlights ✨🏆
+
+</div>
 
 <div align="center">
 
@@ -63,7 +71,7 @@ struct MuhammadSubhan {
 ![Merged Fixes](https://img.shields.io/badge/Merged_Fixes-Upstream-brightgreen?style=for-the-badge)
 ![Open PRs](https://img.shields.io/badge/Open_Fix_PRs-4-blue?style=for-the-badge)
 
-### ✨🔒✨ Security Research Highlights ✨🔒✨
+## ✨🔒✨ Security Research Highlights ✨🔒✨
 
 </div>
 
@@ -76,17 +84,15 @@ struct MuhammadSubhan {
 | 📦 **Open PRs** | Fix PRs open upstream | [protocolbuffers/protobuf #31866](https://github.com/protocolbuffers/protobuf/pull/31866) & [#31867](https://github.com/protocolbuffers/protobuf/pull/31867) · [google-gemini/gemini-cli #30475](https://github.com/google-gemini/gemini-cli/pull/30475) |
 | 🐛 **libzip** | Reported #664, fixed & merged; recent fixes | [PR #672](https://github.com/nih-at/libzip/pull/672) Merged (Fixes [#669](https://github.com/nih-at/libzip/issues/669)) · [PR #673](https://github.com/nih-at/libzip/pull/673) Merged (Fixes [#670](https://github.com/nih-at/libzip/issues/670)) · [PR #674](https://github.com/nih-at/libzip/pull/674) Open (Fixes [#671](https://github.com/nih-at/libzip/issues/671)) · [PR #665](https://github.com/nih-at/libzip/pull/665) Merged — chiliec's fix for my issue [#664](https://github.com/nih-at/libzip/issues/664) |
 
-### 🏆 Hall of Fame
-
 <div align="center">
 
-# 🏆✨🏆✨🏆
+# 🏆✨🏆 Hall of Fame 🏆✨🏆
 
 ![Hall of Fame](https://img.shields.io/badge/Hall_of_Fame-WeKan_%2B_FIM_One-gold?style=for-the-badge&logo=github)
 ![Entries](https://img.shields.io/badge/Entries-5-brightgreen?style=for-the-badge)
 ![Stars](https://img.shields.io/badge/Gold_Stars-25-yellow?style=for-the-badge)
 
-### ⭐⭐⭐⭐⭐ &nbsp; WeKan Hall of Fame &nbsp; ⭐⭐⭐⭐⭐
+## ⭐⭐⭐⭐⭐ &nbsp; WeKan Hall of Fame &nbsp; ⭐⭐⭐⭐⭐
 
 **[View the official Hall of Fame listing →](https://wekan.fi/hall-of-fame/)**
 
@@ -106,7 +112,7 @@ struct MuhammadSubhan {
 ![Entries](https://img.shields.io/badge/Entries-3-brightgreen?style=for-the-badge)
 ![Severity](https://img.shields.io/badge/2_High_%2B_1_Medium-red?style=for-the-badge)
 
-### ⭐⭐⭐ &nbsp; FIM One Security Hall of Fame &nbsp; ⭐⭐⭐
+## ⭐⭐⭐ &nbsp; FIM One Security Hall of Fame &nbsp; ⭐⭐⭐
 
 **[View the official Security Hall of Fame listing →](https://docs.one.fim.ai/security)**
 
@@ -122,17 +128,29 @@ struct MuhammadSubhan {
 - ⏳ UNICEF — report filed, under review
 - ⏳ VICIdial — reports filed, credit requested
 
-### 🎖️ Recognised Fixes
+<div align="center">
+
+## 🎖️✨ Recognised Fixes ✨🎖️
+
+</div>
 
 - **tflite-micro** — security patch recognised under Google's Patch Rewards Program (reward approved)
 
-### 🚧 Currently Building
+<div align="center">
+
+## 🚧✨ Currently Building ✨🚧
+
+</div>
 
 - **Memory-safety research** — verified Android, Chromium and open-source C/C++ findings with reproducible proof-of-concept harnesses
 - **Upstream fixes** — turning confirmed reports into reviewed fix pull requests
 - **Security operations skills** — Wazuh SIEM, detection workflows and hands-on lab practice
 
-### 🛡️ Tools & Tech
+<div align="center">
+
+## 🛡️✨ Tools & Tech ✨🛡️
+
+</div>
 
 | Area | Tools |
 | --- | --- |
@@ -143,7 +161,11 @@ struct MuhammadSubhan {
 | **Security operations** | Wazuh SIEM, log analysis, detection practice |
 | **Workflow** | Git, GitHub Actions, issue-first disclosure, upstream fix PRs |
 
-### 📊 GitHub Stats
+<div align="center">
+
+## 📊✨ GitHub Stats ✨📊
+
+</div>
 
 <div align="center">
 
