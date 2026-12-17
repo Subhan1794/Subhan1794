@@ -20,8 +20,8 @@
 [![Email](https://img.shields.io/badge/Email-subhanashfaq66%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:subhanashfaq66@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Subhan1794-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Subhan1794)
 ![Profile Views](https://komarev.com/ghpvc/?username=Subhan1794&color=7c3aed&style=flat-square&label=Profile+Views)
-![Hall of Fame](https://img.shields.io/badge/Hall_of_Fame-WeKan-gold?style=flat-square&logo=github)
-![Advisories](https://img.shields.io/badge/Published_Advisories-8-red?style=flat-square&logo=github)
+![Hall of Fame](https://img.shields.io/badge/Hall_of_Fame-WeKan_%2B_FIM_One-gold?style=flat-square&logo=github)
+![Advisories](https://img.shields.io/badge/Published_Advisories-11-red?style=flat-square&logo=github)
 
 </div>
 
@@ -59,7 +59,7 @@ struct MuhammadSubhan {
 
 <div align="center">
 
-![Security Advisories](https://img.shields.io/badge/Security_Advisories-8_Published-red?style=for-the-badge&logo=github)
+![Security Advisories](https://img.shields.io/badge/Security_Advisories-11_Published-red?style=for-the-badge&logo=github)
 ![Merged Fixes](https://img.shields.io/badge/Merged_Fixes-Upstream-brightgreen?style=for-the-badge)
 ![Open PRs](https://img.shields.io/badge/Open_Fix_PRs-4-blue?style=for-the-badge)
 
@@ -82,7 +82,7 @@ struct MuhammadSubhan {
 
 # 🏆✨🏆✨🏆
 
-![Hall of Fame](https://img.shields.io/badge/Hall_of_Fame-WeKan-gold?style=for-the-badge&logo=github)
+![Hall of Fame](https://img.shields.io/badge/Hall_of_Fame-WeKan_%2B_FIM_One-gold?style=for-the-badge&logo=github)
 ![Entries](https://img.shields.io/badge/Entries-5-brightgreen?style=for-the-badge)
 ![Stars](https://img.shields.io/badge/Gold_Stars-25-yellow?style=for-the-badge)
 
@@ -100,8 +100,34 @@ struct MuhammadSubhan {
 | **ListSyncSourceBleed** | 2026-12-16 | ⭐⭐⭐⭐⭐ | No CVE assigned yet |
 | **VoteScopeBleed** | 2026-12-16 | ⭐⭐⭐⭐⭐ | No CVE assigned yet |
 
+<div align="center">
+
+![FIM One](https://capsule-render.vercel.app/api?type=waving&color=0:0a0018,50:7c3aed,100:f5c542&height=120&section=header&text=FIM%20One&fontSize=36&fontColor=ffffff&animation=fadeIn&desc=Security%20Hall%20of%20Fame&descSize=16&descAlignY=62)
+
+![FIM One Hall of Fame](https://img.shields.io/badge/Hall_of_Fame-FIM_One-gold?style=for-the-badge&logo=github)
+![Entries](https://img.shields.io/badge/Entries-3-brightgreen?style=for-the-badge)
+![Severity](https://img.shields.io/badge/2_High_%2B_1_Medium-red?style=for-the-badge)
+
+### ⭐⭐⭐ &nbsp; FIM One Security Hall of Fame &nbsp; ⭐⭐⭐
+
+**[View the official Security Hall of Fame listing →](https://docs.one.fim.ai/security)**
+
+</div>
+
+| 🏆 Vulnerability | Severity | Advisory |
+| --- | --- | --- |
+| Database builder tools acting on another user's connector schema | High | Published advisory |
+| DNS rebinding past the MCP server URL check | High | Published advisory |
+| Skill and workflow subscriptions reaching another organization's shared resources | Medium | Published advisory |
+
+Advisories: [GHSA-8f8r-cj2j-6672](https://github.com/fim-ai/fim-one/security/advisories/GHSA-8f8r-cj2j-6672) · [GHSA-v979-wqwc-p93p](https://github.com/fim-ai/fim-one/security/advisories/GHSA-v979-wqwc-p93p) · [GHSA-jj7x-hp5r-4mfc](https://github.com/fim-ai/fim-one/security/advisories/GHSA-jj7x-hp5r-4mfc)
+
 - ⏳ UNICEF — report filed, under review
 - ⏳ VICIdial — reports filed, credit requested
+
+### 🎖️ Recognised Fixes
+
+- **tflite-micro** — security patch recognised under Google's Patch Rewards Program (reward approved)
 
 ### 🚧 Currently Building
 
