@@ -114,11 +114,10 @@ struct MuhammadSubhan {
 
 | 🏆 Vulnerability | Severity | Advisory |
 | --- | --- | --- |
-| Database builder tools acting on another user's connector schema | High | Published advisory |
-| DNS rebinding past the MCP server URL check | High | Published advisory |
-| Skill and workflow subscriptions reaching another organization's shared resources | Medium | Published advisory |
+| Database builder tools acting on another user's connector schema | High | [GHSA-8f8r-cj2j-6672](https://github.com/fim-ai/fim-one/security/advisories/GHSA-8f8r-cj2j-6672) |
+| DNS rebinding past the MCP server URL check | High | [GHSA-v979-wqwc-p93p](https://github.com/fim-ai/fim-one/security/advisories/GHSA-v979-wqwc-p93p) |
+| Skill and workflow subscriptions reaching another organization's shared resources | Medium | [GHSA-jj7x-hp5r-4mfc](https://github.com/fim-ai/fim-one/security/advisories/GHSA-jj7x-hp5r-4mfc) |
 
-Advisories: [GHSA-8f8r-cj2j-6672](https://github.com/fim-ai/fim-one/security/advisories/GHSA-8f8r-cj2j-6672) · [GHSA-v979-wqwc-p93p](https://github.com/fim-ai/fim-one/security/advisories/GHSA-v979-wqwc-p93p) · [GHSA-jj7x-hp5r-4mfc](https://github.com/fim-ai/fim-one/security/advisories/GHSA-jj7x-hp5r-4mfc)
 
 - ⏳ UNICEF — report filed, under review
 - ⏳ VICIdial — reports filed, credit requested
