@@ -20,7 +20,7 @@
 [![Email](https://img.shields.io/badge/Email-subhanashfaq66%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:subhanashfaq66@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Subhan1794-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Subhan1794)
 ![Profile Views](https://komarev.com/ghpvc/?username=Subhan1794&color=7c3aed&style=flat-square&label=Profile+Views)
-![Hall of Fame](https://img.shields.io/badge/Hall_of_Fame-WeKan_%2B_FIM_One-gold?style=flat-square&logo=github)
+![Hall of Fame](https://img.shields.io/badge/Hall_of_Fame-WeKan_%2B_FIM_One_%2B_VICIdial-gold?style=flat-square&logo=github)
 ![Advisories](https://img.shields.io/badge/Published_Advisories-11-red?style=flat-square&logo=github)
 
 </div>
@@ -49,21 +49,13 @@ struct MuhammadSubhan {
 };
 ```
 
-<div align="center">
-
-## 🔍✨ What I Do ✨🔍
-
-</div>
+### 🔍 What I do
 
 - Hunt memory-safety bugs — OOB read/write, use-after-free, integer overflow, DoS — in Android native code, Chromium, and OSS C/C++ libraries
 - Verify every finding twice, with ASan/UBSan proof — no static-only claims, no fake proof
 - File the issue, then open the fix PR myself, so the fix actually lands upstream
 
-<div align="center">
-
-## 🏆✨ Highlights ✨🏆
-
-</div>
+### 🏆 Highlights
 
 <div align="center">
 
@@ -71,28 +63,30 @@ struct MuhammadSubhan {
 ![Merged Fixes](https://img.shields.io/badge/Merged_Fixes-Upstream-brightgreen?style=for-the-badge)
 ![Open PRs](https://img.shields.io/badge/Open_Fix_PRs-4-blue?style=for-the-badge)
 
-## ✨🔒✨ Security Research Highlights ✨🔒✨
+### ✨🔒✨ Security Research Highlights ✨🔒✨
 
 </div>
 
 | 🏆 Area | 📌 Achievement | 🔗 Details |
 | --- | --- | --- |
-| 🔒 **lha** | Reporter on published GitHub Security Advisories | [GHSA-x4qf-5wxg-8xx4](https://github.com/jca02266/lha/security/advisories/GHSA-x4qf-5wxg-8xx4) · [GHSA-xw8c-3944-g3rw](https://github.com/jca02266/lha/security/advisories/GHSA-xw8c-3944-g3rw) · [GHSA-67fx-fwj5-6973](https://github.com/jca02266/lha/security/advisories/GHSA-67fx-fwj5-6973) |
+| 🔒 **lha** | Reporter on published GitHub Security Advisories | [GHSA-x4qf-5wxg-8xx4](https://github.com/advisories/GHSA-x4qf-5wxg-8xx4) · [GHSA-xw8c-3944-g3rw](https://github.com/advisories/GHSA-xw8c-3944-g3rw) · [GHSA-67fx-fwj5-6973](https://github.com/advisories/GHSA-67fx-fwj5-6973) |
 | 🔒 **WeKan** | Reporter on published GitHub Security Advisories (Moderate, published 2026-12-16) | [GHSA-4c76-w5pg-2qjj](https://github.com/wekan/wekan/security/advisories/GHSA-4c76-w5pg-2qjj) · [GHSA-7m6p-v2vj-r39h](https://github.com/wekan/wekan/security/advisories/GHSA-7m6p-v2vj-r39h) · [GHSA-jw3p-pffx-r44m](https://github.com/wekan/wekan/security/advisories/GHSA-jw3p-pffx-r44m) · [GHSA-mprq-vg65-wjvw](https://github.com/wekan/wekan/security/advisories/GHSA-mprq-vg65-wjvw) · [GHSA-f3jc-rx74-57pg](https://github.com/wekan/wekan/security/advisories/GHSA-f3jc-rx74-57pg) |
 | 🐛 **libical** | Reported #1514 — fixed and merged (maintainer's fix) | [PR #1518](https://github.com/libical/libical/pull/1518) |
 | 🔧 **Upstream** | Fixes merged | [google/highway #3466](https://github.com/google/highway/pull/3466) · [google/gemma.cpp #1062](https://github.com/google/gemma.cpp/pull/1062) · Filament fixes |
-| 📦 **Open PRs** | Fix PRs open upstream | [protocolbuffers/protobuf #31866](https://github.com/protocolbuffers/protobuf/pull/31866) & [#31867](https://github.com/protocolbuffers/protobuf/pull/31867) · [google-gemini/gemini-cli #30910](https://github.com/google-gemini/gemini-cli/pull/30910) |
+| 📦 **Open PRs** | Fix PRs open upstream | [protocolbuffers/protobuf #31866](https://github.com/protocolbuffers/protobuf/pull/31866) & [#31867](https://github.com/protocolbuffers/protobuf/pull/31867) · [google-gemini/gemini-cli #30475](https://github.com/google-gemini/gemini-cli/pull/30475) |
 | 🐛 **libzip** | Reported #664, fixed & merged; recent fixes | [PR #672](https://github.com/nih-at/libzip/pull/672) Merged (Fixes [#669](https://github.com/nih-at/libzip/issues/669)) · [PR #673](https://github.com/nih-at/libzip/pull/673) Merged (Fixes [#670](https://github.com/nih-at/libzip/issues/670)) · [PR #674](https://github.com/nih-at/libzip/pull/674) Open (Fixes [#671](https://github.com/nih-at/libzip/issues/671)) · [PR #665](https://github.com/nih-at/libzip/pull/665) Merged — chiliec's fix for my issue [#664](https://github.com/nih-at/libzip/issues/664) |
+
+### 🏆 Hall of Fame
 
 <div align="center">
 
-# 🏆✨🏆 Hall of Fame 🏆✨🏆
+# 🏆✨🏆✨🏆
 
-![Hall of Fame](https://img.shields.io/badge/Hall_of_Fame-WeKan_%2B_FIM_One-gold?style=for-the-badge&logo=github)
+![Hall of Fame](https://img.shields.io/badge/Hall_of_Fame-WeKan_%2B_FIM_One_%2B_VICIdial-gold?style=for-the-badge&logo=github)
 ![Entries](https://img.shields.io/badge/Entries-5-brightgreen?style=for-the-badge)
 ![Stars](https://img.shields.io/badge/Gold_Stars-25-yellow?style=for-the-badge)
 
-## ⭐⭐⭐⭐⭐ &nbsp; WeKan Hall of Fame &nbsp; ⭐⭐⭐⭐⭐
+### ⭐⭐⭐⭐⭐ &nbsp; WeKan Hall of Fame &nbsp; ⭐⭐⭐⭐⭐
 
 **[View the official Hall of Fame listing →](https://wekan.fi/hall-of-fame/)**
 
@@ -112,7 +106,7 @@ struct MuhammadSubhan {
 ![Entries](https://img.shields.io/badge/Entries-3-brightgreen?style=for-the-badge)
 ![Severity](https://img.shields.io/badge/2_High_%2B_1_Medium-red?style=for-the-badge)
 
-## ⭐⭐⭐ &nbsp; FIM One Security Hall of Fame &nbsp; ⭐⭐⭐
+### ⭐⭐⭐ &nbsp; FIM One Security Hall of Fame &nbsp; ⭐⭐⭐
 
 **[View the official Security Hall of Fame listing →](https://docs.one.fim.ai/security)**
 
@@ -125,32 +119,34 @@ struct MuhammadSubhan {
 | Skill and workflow subscriptions reaching another organization's shared resources | Medium | [GHSA-jj7x-hp5r-4mfc](https://github.com/fim-ai/fim-one/security/advisories/GHSA-jj7x-hp5r-4mfc) |
 
 
-- ⏳ UNICEF — report filed, under review
-- ⏳ VICIdial — reports filed, credit requested
-
 <div align="center">
 
-## 🎖️✨ Recognised Fixes ✨🎖️
+![VICIdial Hall of Fame](https://img.shields.io/badge/Hall_of_Fame-VICIdial-gold?style=for-the-badge&logo=github)
+![Listed](https://img.shields.io/badge/Listed-2026--12--18-brightgreen?style=for-the-badge)
+
+### ⭐ &nbsp; VICIdial Security Thanks &nbsp; ⭐
+
+**[View the official Security Thanks listing →](https://vicidial.org/security_thanks.php)**
 
 </div>
+
+| 🏆 Recognition | 📅 Date | 🔗 Listing |
+| --- | --- | --- |
+| **VICIdial Security Thanks** — responsible disclosure, reports under mitigation | 2026-12-18 | [security_thanks.php](https://vicidial.org/security_thanks.php) |
+
+- ⏳ UNICEF — report filed, under review
+
+### 🎖️ Recognised Fixes
 
 - **tflite-micro** — security patch recognised under Google's Patch Rewards Program (reward approved)
 
-<div align="center">
-
-## 🚧✨ Currently Building ✨🚧
-
-</div>
+### 🚧 Currently Building
 
 - **Memory-safety research** — verified Android, Chromium and open-source C/C++ findings with reproducible proof-of-concept harnesses
 - **Upstream fixes** — turning confirmed reports into reviewed fix pull requests
 - **Security operations skills** — Wazuh SIEM, detection workflows and hands-on lab practice
 
-<div align="center">
-
-## 🛡️✨ Tools & Tech ✨🛡️
-
-</div>
+### 🛡️ Tools & Tech
 
 | Area | Tools |
 | --- | --- |
@@ -161,11 +157,7 @@ struct MuhammadSubhan {
 | **Security operations** | Wazuh SIEM, log analysis, detection practice |
 | **Workflow** | Git, GitHub Actions, issue-first disclosure, upstream fix PRs |
 
-<div align="center">
-
-## 📊✨ GitHub Stats ✨📊
-
-</div>
+### 📊 GitHub Stats
 
 <div align="center">
 
