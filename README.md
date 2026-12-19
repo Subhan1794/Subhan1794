@@ -20,7 +20,7 @@
 [![Email](https://img.shields.io/badge/Email-subhanashfaq66%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:subhanashfaq66@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Subhan1794-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Subhan1794)
 ![Profile Views](https://komarev.com/ghpvc/?username=Subhan1794&color=7c3aed&style=flat-square&label=Profile+Views)
-![Hall of Fame](https://img.shields.io/badge/Hall_of_Fame-WeKan_%2B_FIM_One_%2B_VICIdial-gold?style=flat-square&logo=github)
+![Hall of Fame](https://img.shields.io/badge/Hall_of_Fame-WeKan_%2B_FIM_One_%2B_VICIdial_%2B_TU_Delft-gold?style=flat-square&logo=github)
 ![Advisories](https://img.shields.io/badge/Published_Advisories-11-red?style=flat-square&logo=github)
 
 </div>
@@ -82,7 +82,7 @@ struct MuhammadSubhan {
 
 # 🏆✨🏆✨🏆
 
-![Hall of Fame](https://img.shields.io/badge/Hall_of_Fame-WeKan_%2B_FIM_One_%2B_VICIdial-gold?style=for-the-badge&logo=github)
+![Hall of Fame](https://img.shields.io/badge/Hall_of_Fame-WeKan_%2B_FIM_One_%2B_VICIdial_%2B_TU_Delft-gold?style=for-the-badge&logo=github)
 ![Entries](https://img.shields.io/badge/Entries-5-brightgreen?style=for-the-badge)
 ![Stars](https://img.shields.io/badge/Gold_Stars-25-yellow?style=for-the-badge)
 
@@ -133,6 +133,21 @@ struct MuhammadSubhan {
 | 🏆 Recognition | 📅 Date | 🔗 Listing |
 | --- | --- | --- |
 | **VICIdial Security Thanks** — responsible disclosure, reports under mitigation | 2026-12-18 | [security_thanks.php](https://vicidial.org/security_thanks.php) |
+
+<div align="center">
+
+![TU Delft Hall of Fame](https://img.shields.io/badge/Hall_of_Fame-TU_Delft-gold?style=for-the-badge&logo=github)
+![Listed](https://img.shields.io/badge/Listed-2026--12--19-brightgreen?style=for-the-badge)
+
+### ⭐⭐ &nbsp; TU Delft Hall of Fame 2026 &nbsp; ⭐⭐
+
+**[View the official Hall of Fame listing →](https://www.tudelft.nl/en/hall-of-fame)**
+
+</div>
+
+| 🏆 Recognition | 📅 Date | 🔗 Listing |
+| --- | --- | --- |
+| **TU Delft Hall of Fame** — responsible disclosure, 2 reports in 2026 | 2026-12-19 | [tudelft.nl/en/hall-of-fame](https://www.tudelft.nl/en/hall-of-fame) |
 
 - ⏳ UNICEF — report filed, under review
 
