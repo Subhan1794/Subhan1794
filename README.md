@@ -10,7 +10,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F5C542&center=true&width=340&lines=Security+Researcher;Hall+of+Fame+Researcher;Responsible+Disclosure+Advocate;Open+Source+Contributor)](https://git.io/typing-svg)
 
-**Cybersecurity Student | Security Researcher | Hall of Fame: WeKan & FIM One & VICIdial & TU Delft & BlueSpice & UNICEF**
+**Cybersecurity Student | Security Researcher | Hall of Fame: WeKan & FIM One & VICIdial & TU Delft & BlueSpice | CVE-2026-154283 & CVE-2026-155497 | AI-Assisted Coding & Automation | Wazuh SIEM | CEH v13 | CompTIA A+**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/muhammad-subhan-79516a366)
 [![Email](https://img.shields.io/badge/Email-Contact-red?style=flat-square&logo=gmail)](mailto:ranasubhan1794@gmail.com)
@@ -42,7 +42,7 @@ My work spans:
 - **Public Sector** — Vulnerabilities reported in systems connected to public services and government infrastructure.
   - UNICEF
 - **CVE Publications** — Credited security research with CVE records assigned to identified vulnerabilities.
-  - CVE-2025-10528 · CVE-2025-12129 · CVE-2025-12139
+  - CVE-2026-154283 · CVE-2026-155497
 
 ---
 
@@ -101,15 +101,15 @@ CVE: none yet — fixes merged / credited via Hall of Fame.
 
 ### 🛡️ CVEs
 
-[![CVEs](https://img.shields.io/badge/CVEs-3%20Published-critical?style=flat-square&logo=cve)](https://cveawg.mitre.org/api/cve/CVE-2025-10528)
-[![BlueSpice](https://img.shields.io/badge/BlueSpice-CVE%20Credits-6a1b9a?style=flat-square)](https://cveawg.mitre.org/api/cve/CVE-2025-10528)
+[![CVEs](https://img.shields.io/badge/CVEs-2%20Published-critical?style=flat-square&logo=cve)](https://www.cve.org/CVERecord?id=CVE-2026-154283)
+[![BlueSpice](https://img.shields.io/badge/CVE%20Credits-6a1b9a?style=flat-square)](https://www.cve.org/CVERecord?id=CVE-2026-154283)
 
-- **CVE-2025-10528** — BlueSpiceReminder extension
-  - Credited: Muhammad Subhan (Subhan1794) — [cve.org record](https://cveawg.mitre.org/api/cve/CVE-2025-10528)
-- **CVE-2025-12129** — BlueSpiceReminder extension
-  - Credited: Muhammad Subhan (Subhan1794) — [cve.org record](https://cveawg.mitre.org/api/cve/CVE-2025-12129)
-- **CVE-2025-12139** — BlueSpiceReminder extension
-  - Credited: Muhammad Subhan (Subhan1794) — [cve.org record](https://cveawg.mitre.org/api/cve/CVE-2025-12139)
+- **CVE-2026-154283** — Credited researcher: Muhammad Subhan (Subhan1794)
+  - Credited: Muhammad Subhan (Subhan1794) — [cve.org record](https://www.cve.org/CVERecord?id=CVE-2026-154283)
+- **CVE-2026-155497** — Credited researcher: Muhammad Subhan (Subhan1794)
+  - Credited: Muhammad Subhan (Subhan1794) — [cve.org record](https://www.cve.org/CVERecord?id=CVE-2026-155497)
+- 🏆 **Hall of Fame:** WeKan · FIM One · VICIdial · TU Delft · BlueSpice
+
 
 ---
 
