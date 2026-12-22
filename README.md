@@ -201,30 +201,30 @@ struct MuhammadSubhan {
 
 <div align="center">
 
-    ![BlueSpice Hall of Fame](https://img.shields.io/badge/Hall_of_Fame-BlueSpice-gold?style=for-the-badge)
-    ![Listed](https://img.shields.io/badge/Listed-2026--12--22-brightgreen?style=for-the-badge)
+![BlueSpice Hall of Fame](https://img.shields.io/badge/Hall_of_Fame-BlueSpice-gold?style=for-the-badge)
+![Listed](https://img.shields.io/badge/Listed-2026--12--22-brightgreen?style=for-the-badge)
 
-    ### ⭐⭐&nbsp; BlueSpice Hall of Fame 2026 &nbsp;⭐⭐
+### ⭐⭐&nbsp; BlueSpice Hall of Fame 2026 &nbsp;⭐⭐
 
-    **[View the official Hall of Fame listing →](https://en.wiki.bluespice.com/wiki/Security:Hall_of_Fame)**
+**[View the official Hall of Fame listing →](https://en.wiki.bluespice.com/wiki/Security:Hall_of_Fame)**
 
-    </div>
+</div>
 
-    | 🏆 Recognition | 📅 Date | 🔗 Listing |
-    | --- | --- | --- |
-    | **BlueSpice Hall of Fame** — responsible disclosure | 2026-12-22 | [en.wiki.bluespice.com/wiki/Security:Hall_of_Fame](https://en.wiki.bluespice.com/wiki/Security:Hall_of_Fame) |
-    | **BlueSpice Security Advisory BSSA-2026-12** — CVE-2026-154283 & CVE-2026-155497, credited to Muhammad Subhan | 2026-12-22 | [BSSA-2026-12](https://en.wiki.bluespice.com/wiki/Security:Security_Advisories/BSSA-2026-12) |
+| 🏆 Recognition | 📅 Date | 🔗 Listing |
+| --- | --- | --- |
+| **BlueSpice Hall of Fame** — responsible disclosure | 2026-12-22 | [en.wiki.bluespice.com/wiki/Security:Hall_of_Fame](https://en.wiki.bluespice.com/wiki/Security:Hall_of_Fame) |
+| **BlueSpice Security Advisory BSSA-2026-12** — CVE-2026-154283 & CVE-2026-155497, credited to Muhammad Subhan | 2026-12-22 | [BSSA-2026-12](https://en.wiki.bluespice.com/wiki/Security:Security_Advisories/BSSA-2026-12) |
 
-    ### 🛡️ CVEs
+### 🛡️ CVEs
 
-    <div align="center">
+<div align="center">
 
-    ![CVE-2026-154283](https://img.shields.io/badge/CVE--2026--154283-BlueSpice-gold?style=for-the-badge)
-    ![CVE-2026-155497](https://img.shields.io/badge/CVE--2026--155497-BlueSpice-gold?style=for-the-badge)
+![CVE-2026-154283](https://img.shields.io/badge/CVE--2026--154283-BlueSpice-gold?style=for-the-badge)
+![CVE-2026-155497](https://img.shields.io/badge/CVE--2026--155497-BlueSpice-gold?style=for-the-badge)
 
-    </div>
+</div>
 
-    | CVE | Product | Credited to | 🔗 Listing |
-    | --- | --- | --- | --- |
-    | **CVE-2026-154283** | BlueSpiceReminder | Muhammad Subhan | [cve.org/CVERecord?id=CVE-2026-154283](https://www.cve.org/CVERecord?id=CVE-2026-154283) |
-    | **CVE-2026-155497** | BlueSpiceExpiry | Muhammad Subhan | [cve.org/CVERecord?id=CVE-2026-155497](https://www.cve.org/CVERecord?id=CVE-2026-155497) 
+| CVE | Product | Credited to | 🔗 Listing |
+| --- | --- | --- | --- |
+| **CVE-2026-154283** | BlueSpiceReminder | Muhammad Subhan | [cve.org/CVERecord?id=CVE-2026-154283](https://www.cve.org/CVERecord?id=CVE-2026-154283) |
+| **CVE-2026-155497** | BlueSpiceExpiry | Muhammad Subhan | [cve.org/CVERecord?id=CVE-2026-155497](https://www.cve.org/CVERecord?id=CVE-2026-155497) 
