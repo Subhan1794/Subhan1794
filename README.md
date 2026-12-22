@@ -68,6 +68,7 @@ Security researcher focused on finding and responsibly disclosing vulnerabilitie
 | --- | --- | --- |
 | CVE-2026-154283 | Muhammad Subhan (Subhan1794), finder | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-154283) |
 | CVE-2026-155497 | Muhammad Subhan (Subhan1794), finder | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-155497) |
+| CVE-2026-53490 | Muhammad Subhan (Subhan1794), finder - containerd credit accepted | Public record pending ([cve.org](https://www.cve.org/CVERecord?id=CVE-2026-53490)) |
 
 ---
 
