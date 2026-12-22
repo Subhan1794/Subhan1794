@@ -10,7 +10,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F5C542&center=true&vCenter=true&width=435&lines=Security+Researcher;Memory-Safety+Bug+Hunter;Android+%26+Chromium;Open-Source+Contributor)](https://git.io/typing-svg)
 
-**Cybersecurity Student | Security Researcher | WeKan Hall of Fame | AI-Assisted Coding & Automation | Wazuh SIEM | CEH v13 | CompTIA A+**
+**Cybersecurity Student | Security Researcher | Hall of Fame: WeKan & FIM One & VICIdial & TU Delft & BlueSpice | CVE-2026-154283 & CVE-2026-155497 | AI-Assisted Coding & Automation | Wazuh SIEM | CEH v13 | CompTIA A+**
 
 📍 Lahore, Pakistan
 
@@ -193,3 +193,38 @@ struct MuhammadSubhan {
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=0:f5c542,45:7c3aed,100:0a0018&height=100&section=footer&animation=fadeIn)
 
 </div>
+
+
+---
+
+### 🏆 BlueSpice Hall of Fame
+
+<div align="center">
+
+    ![BlueSpice Hall of Fame](https://img.shields.io/badge/Hall_of_Fame-BlueSpice-gold?style=for-the-badge)
+    ![Listed](https://img.shields.io/badge/Listed-2026--12--22-brightgreen?style=for-the-badge)
+
+    ### ⭐⭐&nbsp; BlueSpice Hall of Fame 2026 &nbsp;⭐⭐
+
+    **[View the official Hall of Fame listing →](https://en.wiki.bluespice.com/wiki/Security:Hall_of_Fame)**
+
+    </div>
+
+    | 🏆 Recognition | 📅 Date | 🔗 Listing |
+    | --- | --- | --- |
+    | **BlueSpice Hall of Fame** — responsible disclosure | 2026-12-22 | [en.wiki.bluespice.com/wiki/Security:Hall_of_Fame](https://en.wiki.bluespice.com/wiki/Security:Hall_of_Fame) |
+    | **BlueSpice Security Advisory BSSA-2026-12** — CVE-2026-154283 & CVE-2026-155497, credited to Muhammad Subhan | 2026-12-22 | [BSSA-2026-12](https://en.wiki.bluespice.com/wiki/Security:Security_Advisories/BSSA-2026-12) |
+
+    ### 🛡️ CVEs
+
+    <div align="center">
+
+    ![CVE-2026-154283](https://img.shields.io/badge/CVE--2026--154283-BlueSpice-gold?style=for-the-badge)
+    ![CVE-2026-155497](https://img.shields.io/badge/CVE--2026--155497-BlueSpice-gold?style=for-the-badge)
+
+    </div>
+
+    | CVE | Product | Credited to | 🔗 Listing |
+    | --- | --- | --- | --- |
+    | **CVE-2026-154283** | BlueSpiceReminder | Muhammad Subhan | [cve.org/CVERecord?id=CVE-2026-154283](https://www.cve.org/CVERecord?id=CVE-2026-154283) |
+    | **CVE-2026-155497** | BlueSpiceExpiry | Muhammad Subhan | [cve.org/CVERecord?id=CVE-2026-155497](https://www.cve.org/CVERecord?id=CVE-2026-155497) 
