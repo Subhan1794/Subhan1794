@@ -2,7 +2,7 @@
 
 # Muhammad Subhan
 
-**Cybersecurity Student | Security Researcher | Hall of Fame: WeKan & FIM One & VICIdial & TU Delft & BlueSpice | CVE-2026-154283 & CVE-2026-155497 | AI-Assisted Coding & Automation | Wazuh SIEM | CEH v13 | CompTIA A+**
+**Cybersecurity Student | Security Researcher | Hall of Fame: WeKan & FIM One & VICIdial & TU Delft & BlueSpice | CVE-2026-154283 & CVE-2026-155497 & CVE-2026-53490 | AI-Assisted Coding & Automation | Wazuh SIEM | CEH v13 | CompTIA A+**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/muhammad-subhan-28a638327)
 [![Email](https://img.shields.io/badge/Email-Contact-red?style=flat-square&logo=gmail)](mailto:subhanashfaq66@gmail.com)
@@ -68,7 +68,7 @@ Security researcher focused on finding and responsibly disclosing vulnerabilitie
 | --- | --- | --- |
 | CVE-2026-154283 | Muhammad Subhan (Subhan1794), finder | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-154283) |
 | CVE-2026-155497 | Muhammad Subhan (Subhan1794), finder | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-155497) |
-| CVE-2026-53490 | Muhammad Subhan (Subhan1794), finder - containerd credit accepted | Public credit ([cve.org](https://www.cve.org/CVERecord?id=CVE-2026-53490)) |
+| CVE-2026-53490 | Muhammad Subhan (Subhan1794), finder - containerd credit accepted | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-53490) · [containerd advisory](https://github.com/containerd/containerd/security/advisories/GHSA-f8w3-6xjc-xvf6) |
 
 ---
 
