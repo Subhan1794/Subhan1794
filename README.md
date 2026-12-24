@@ -72,6 +72,14 @@ Security researcher focused on finding and responsibly disclosing vulnerabilitie
 
 ---
 
+## 🏅 Open-Source Contributions
+
+| Project | Contribution | Link |
+| --- | --- | --- |
+| LZ4 | Credited in the v1.12.0 release changelog for the in-place compression `memmove` fix for overlapping last literals | [v1.12.0 release PR #2340](https://github.com/lz4/lz4/pull/2340) |
+
+---
+
 ## 🧰 Tools & Tech
 
 | Tool | Use |
