@@ -1,0 +1,21 @@
+<svg width="1200" height="150" viewBox="0 0 1200 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated rainbow footer">
+<defs>
+<linearGradient id="rainbow" x1="0%" y1="0%" x2="100%" y2="0%">
+<stop offset="0%" stop-color="#ff004c"><animate attributeName="stop-color" values="#ff004c;#ff7a00;#ffee00;#00e676;#00b0ff;#7c4dff;#ff00e5;#ff004c" dur="10s" repeatCount="indefinite"/></stop>
+<stop offset="20%" stop-color="#ff7a00"><animate attributeName="stop-color" values="#ff7a00;#ffee00;#00e676;#00b0ff;#7c4dff;#ff00e5;#ff004c;#ff7a00" dur="10s" repeatCount="indefinite"/></stop>
+<stop offset="40%" stop-color="#ffee00"><animate attributeName="stop-color" values="#ffee00;#00e676;#00b0ff;#7c4dff;#ff00e5;#ff004c;#ff7a00;#ffee00" dur="10s" repeatCount="indefinite"/></stop>
+<stop offset="60%" stop-color="#00e676"><animate attributeName="stop-color" values="#00e676;#00b0ff;#7c4dff;#ff00e5;#ff004c;#ff7a00;#ffee00;#00e676" dur="10s" repeatCount="indefinite"/></stop>
+<stop offset="80%" stop-color="#00b0ff"><animate attributeName="stop-color" values="#00b0ff;#7c4dff;#ff00e5;#ff004c;#ff7a00;#ffee00;#00e676;#00b0ff" dur="10s" repeatCount="indefinite"/></stop>
+<stop offset="100%" stop-color="#7c4dff"><animate attributeName="stop-color" values="#7c4dff;#ff00e5;#ff004c;#ff7a00;#ffee00;#00e676;#00b0ff;#7c4dff" dur="10s" repeatCount="indefinite"/></stop>
+</linearGradient>
+</defs>
+<path fill="url(#rainbow)" opacity="0.45" d="M0,150 L1200,150 L1200,55 C950,0 750,105 500,50 C300,5 120,35 0,75 Z">
+<animate attributeName="d" dur="9s" repeatCount="indefinite" values="M0,150 L1200,150 L1200,55 C950,0 750,105 500,50 C300,5 120,35 0,75 Z;M0,150 L1200,150 L1200,25 C980,95 760,0 500,70 C300,125 130,10 0,40 Z;M0,150 L1200,150 L1200,55 C950,0 750,105 500,50 C300,5 120,35 0,75 Z"/>
+</path>
+<path fill="url(#rainbow)" opacity="0.8" d="M0,150 L1200,150 L1200,80 C960,20 730,125 480,70 C280,25 110,55 0,95 Z">
+<animate attributeName="d" dur="12s" repeatCount="indefinite" values="M0,150 L1200,150 L1200,80 C960,20 730,125 480,70 C280,25 110,55 0,95 Z;M0,150 L1200,150 L1200,45 C940,110 720,15 470,85 C270,135 120,35 0,20 Z;M0,150 L1200,150 L1200,80 C960,20 730,125 480,70 C280,25 110,55 0,95 Z"/>
+</path>
+<path fill="url(#rainbow)" opacity="0.95" d="M0,150 L1200,150 L1200,105 C900,55 700,140 450,90 C260,55 100,80 0,115 Z">
+<animate attributeName="d" dur="7s" repeatCount="indefinite" values="M0,150 L1200,150 L1200,105 C900,55 700,140 450,90 C260,55 100,80 0,115 Z;M0,150 L1200,150 L1200,70 C920,130 690,40 440,110 C250,160 110,55 0,85 Z;M0,150 L1200,150 L1200,105 C900,55 700,140 450,90 C260,55 100,80 0,115 Z"/>
+</path>
+</svg>

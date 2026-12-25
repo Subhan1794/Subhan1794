@@ -1,7 +1,7 @@
 <!-- ANIMATIONS: DO NOT DELETE - animated header, typing name, profile views, stats, streak and waving footer must stay in every future profile update. -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1a1a1a,100:f5c542&height=200&section=header&text=Muhammad%20Subhan&fontSize=42&fontColor=f5c542&animation=fadeIn&fontAlign=50&fontAlignY=35&desc=Security%20Researcher%20%7C%20Hall%20of%20Fame&descAlign=50&descAlignY=55&descSize=16" alt="Muhammad Subhan animated header" />
+<img width="100%" src="./assets/rainbow-header.svg" alt="Muhammad Subhan animated rainbow header" />
 
 # Hi, I'm Muhammad Subhan 👋
 
@@ -114,6 +114,6 @@ Security researcher focused on finding and responsibly disclosing vulnerabilitie
 
 **Finding vulnerabilities responsibly. Protecting users before disclosure.**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:f5c542,50:1a1a1a,100:000000&height=120&section=footer&animation=fadeIn" alt="Animated footer" />
+<img width="100%" src="./assets/rainbow-footer.svg" alt="Animated rainbow footer" />
 
 </div>

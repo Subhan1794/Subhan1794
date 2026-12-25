@@ -1,0 +1,26 @@
+<svg width="1200" height="220" viewBox="0 0 1200 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Muhammad Subhan animated rainbow header">
+<defs>
+<linearGradient id="rainbow" x1="0%" y1="0%" x2="100%" y2="0%">
+<stop offset="0%" stop-color="#ff004c"><animate attributeName="stop-color" values="#ff004c;#ff7a00;#ffee00;#00e676;#00b0ff;#7c4dff;#ff00e5;#ff004c" dur="10s" repeatCount="indefinite"/></stop>
+<stop offset="20%" stop-color="#ff7a00"><animate attributeName="stop-color" values="#ff7a00;#ffee00;#00e676;#00b0ff;#7c4dff;#ff00e5;#ff004c;#ff7a00" dur="10s" repeatCount="indefinite"/></stop>
+<stop offset="40%" stop-color="#ffee00"><animate attributeName="stop-color" values="#ffee00;#00e676;#00b0ff;#7c4dff;#ff00e5;#ff004c;#ff7a00;#ffee00" dur="10s" repeatCount="indefinite"/></stop>
+<stop offset="60%" stop-color="#00e676"><animate attributeName="stop-color" values="#00e676;#00b0ff;#7c4dff;#ff00e5;#ff004c;#ff7a00;#ffee00;#00e676" dur="10s" repeatCount="indefinite"/></stop>
+<stop offset="80%" stop-color="#00b0ff"><animate attributeName="stop-color" values="#00b0ff;#7c4dff;#ff00e5;#ff004c;#ff7a00;#ffee00;#00e676;#00b0ff" dur="10s" repeatCount="indefinite"/></stop>
+<stop offset="100%" stop-color="#7c4dff"><animate attributeName="stop-color" values="#7c4dff;#ff00e5;#ff004c;#ff7a00;#ffee00;#00e676;#00b0ff;#7c4dff" dur="10s" repeatCount="indefinite"/></stop>
+</linearGradient>
+<filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000000" flood-opacity="0.45"/></filter>
+</defs>
+<path fill="url(#rainbow)" opacity="0.45" d="M0,0 L1200,0 L1200,120 C950,190 750,70 500,130 C300,178 120,150 0,105 Z">
+<animate attributeName="d" dur="9s" repeatCount="indefinite" values="M0,0 L1200,0 L1200,120 C950,190 750,70 500,130 C300,178 120,150 0,105 Z;M0,0 L1200,0 L1200,155 C980,80 760,185 500,105 C300,45 130,175 0,140 Z;M0,0 L1200,0 L1200,120 C950,190 750,70 500,130 C300,178 120,150 0,105 Z"/>
+</path>
+<path fill="url(#rainbow)" opacity="0.75" d="M0,0 L1200,0 L1200,145 C960,205 730,95 480,150 C280,195 110,165 0,130 Z">
+<animate attributeName="d" dur="12s" repeatCount="indefinite" values="M0,0 L1200,0 L1200,145 C960,205 730,95 480,150 C280,195 110,165 0,130 Z;M0,0 L1200,0 L1200,105 C940,175 720,60 470,125 C270,175 120,120 0,165 Z;M0,0 L1200,0 L1200,145 C960,205 730,95 480,150 C280,195 110,165 0,130 Z"/>
+</path>
+<path fill="url(#rainbow)" opacity="0.95" d="M0,0 L1200,0 L1200,95 C900,150 700,55 450,105 C260,142 100,125 0,85 Z">
+<animate attributeName="d" dur="7s" repeatCount="indefinite" values="M0,0 L1200,0 L1200,95 C900,150 700,55 450,105 C260,142 100,125 0,85 Z;M0,0 L1200,0 L1200,130 C920,70 690,160 440,85 C250,30 110,145 0,115 Z;M0,0 L1200,0 L1200,95 C900,150 700,55 450,105 C260,142 100,125 0,85 Z"/>
+</path>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" text-anchor="middle" filter="url(#shadow)">
+<text x="600" y="82" font-size="52" font-weight="800" fill="#ffffff">Muhammad Subhan<animate attributeName="opacity" values="0;1" dur="1.2s" fill="freeze"/></text>
+<text x="600" y="122" font-size="21" font-weight="600" fill="#ffffff">Security Researcher | Hall of Fame<animate attributeName="opacity" values="0;1" dur="1.8s" fill="freeze"/></text>
+</g>
+</svg>
