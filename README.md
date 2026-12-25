@@ -1,11 +1,18 @@
+<!-- ANIMATIONS: DO NOT DELETE - animated header, typing name, profile views, stats, streak and waving footer must stay in every future profile update. -->
 <div align="center">
 
-# Muhammad Subhan
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1a1a1a,100:f5c542&height=200&section=header&text=Muhammad%20Subhan&fontSize=42&fontColor=f5c542&animation=fadeIn&fontAlign=50&fontAlignY=35&desc=Security%20Researcher%20%7C%20Hall%20of%20Fame&descAlign=50&descAlignY=55&descSize=16" alt="Muhammad Subhan animated header" />
+
+# Hi, I'm Muhammad Subhan 👋
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F5C542&center=true&vCenter=true&width=500&lines=Security+Researcher;Hall+of+Fame+Researcher;Responsible+Disclosure+Advocate;Open+Source+Contributor" alt="Typing animation" />
 
 **Cybersecurity Student | Security Researcher | Hall of Fame: WeKan & FIM One & VICIdial & TU Delft & BlueSpice | CVE-2026-154283 & CVE-2026-155497 & CVE-2026-53490 | AI-Assisted Coding & Automation | Wazuh SIEM | CEH v13 | CompTIA A+**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/muhammad-subhan-28a638327)
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=flat-square&logo=gmail)](mailto:subhanashfaq66@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-000000?style=for-the-badge&logo=linkedin&logoColor=f5c542)](https://www.linkedin.com/in/muhammad-subhan-28a638327)
+[![Email](https://img.shields.io/badge/Email-Contact-000000?style=for-the-badge&logo=gmail&logoColor=f5c542)](mailto:subhanashfaq66@gmail.com)
+
+<img src="https://komarev.com/ghpvc/?username=Subhan1794&color=f5c542&style=for-the-badge&label=Profile+Views" alt="Profile views" />
 
 </div>
 
@@ -92,10 +99,21 @@ Security researcher focused on finding and responsibly disclosing vulnerabilitie
 | Git & GitHub | Collaboration and disclosure |
 | Android, Java, PHP | Security testing and development |
 
+
 ---
+
+## 📊 GitHub Stats
 
 <div align="center">
 
+<img src="https://github-readme-stats.vercel.app/api?username=Subhan1794&show_icons=true&theme=dark&bg_color=000000&title_color=f5c542&icon_color=f5c542&text_color=ffffff&border_color=f5c542&include_all_commits=true&count_private=true" alt="Subhan1794 GitHub Stats" />
+
+<img src="https://streak-stats.demolab.com/?user=Subhan1794&theme=dark&background=000000&ring=f5c542&fire=f5c542&currStreakLabel=f5c542&border=f5c542" alt="GitHub Streak" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Subhan1794&layout=compact&theme=dark&bg_color=000000&title_color=f5c542&text_color=ffffff&border_color=f5c542" alt="Top Languages" />
+
 **Finding vulnerabilities responsibly. Protecting users before disclosure.**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:f5c542,50:1a1a1a,100:000000&height=120&section=footer&animation=fadeIn" alt="Animated footer" />
 
 </div>
