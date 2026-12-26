@@ -40,6 +40,7 @@ Security researcher focused on finding and responsibly disclosing vulnerabilitie
 | VICIdial | Listed, third name | [Security thanks](https://vicidial.org/security_thanks.php) |
 | TU Delft | 2 reports, top of the 2026 list | [Hall of Fame](https://www.tudelft.nl/en/hall-of-fame) |
 | BlueSpice | Hall of Fame, 2 CVE credits | [Security advisories](https://bluespice.com/category/security-advisories/) |
+| FreeScout | Published security advisory, Medium, credited to Muhammad Subhan | [GHSA-2c6p-cpc3-5hh9](https://github.com/freescout-help-desk/freescout/security/advisories/GHSA-2c6p-cpc3-5hh9) |
 
 ### WeKan
 
@@ -58,6 +59,12 @@ Security researcher focused on finding and responsibly disclosing vulnerabilitie
 | [GHSA-8f8r-cj2j-6672](https://github.com/advisories/GHSA-8f8r-cj2j-6672) | Database builder, cross-tenant | High |
 | [GHSA-v979-wqwc-p93p](https://github.com/advisories/GHSA-v979-wqwc-p93p) | MCP DNS rebinding | High |
 | [GHSA-jj7x-hp5r-4mfc](https://github.com/advisories/GHSA-jj7x-hp5r-4mfc) | Skill / workflow subscription | Medium |
+
+### FreeScout
+
+| Advisory | Area | Severity |
+| --- | --- | --- |
+| [GHSA-2c6p-cpc3-5hh9](https://github.com/freescout-help-desk/freescout/security/advisories/GHSA-2c6p-cpc3-5hh9) | Mailbox OAuth callback missing/empty state (CWE-352) | Medium |
 
 ### VICIdial, TU Delft, BlueSpice
 
